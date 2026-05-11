@@ -3,8 +3,8 @@
 Instalación y ejecución de forma local:
 ```bash
 # 1. Clonar el repositorio e ingresar a la carpeta
-git clone <url repositorio>
-cd <carpeta>
+git clone https://github.com/0carloscastillo0/dashboardSells.git
+cd dashboardSells
 
 # 2. Instalar las dependencias
 npm install
